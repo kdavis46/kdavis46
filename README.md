@@ -68,9 +68,6 @@ Includes interactive dashboards, automation assessments, savings calculators, wo
 
 | Project | What to explore |
 | --- | --- |
-| [Ellie Receptionist](https://github.com/kdavis46/ellie-receptionist) | Run the JavaScript matcher with six sample FAQs and see how it handles uncertain inquiries. |
-| [n8n Waitlist Automation](https://github.com/kdavis46/n8n-waitlist-automation) | Trace a signup through Sheets and Gmail, then preview a fictional confirmation in n8n. |
-| [Zayis Business Tools](https://github.com/kdavis46/zayis-business-tools) | Estimate the monthly value of time saved and explore product discovery across a 73-item catalog. |
 | [KarithruAI](https://github.com/kdavis46/karithru-agentic-system) | Test Python rules that route hardware orders to approval or human review. |
 | [Employee recognition feature](https://github.com/kdavis46/spec-driven-feature-design-template) | Review a product specification and acceptance scenarios for moderation and duplicate submissions. |
 
