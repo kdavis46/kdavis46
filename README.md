@@ -6,6 +6,9 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 ## Start here
 
+**[Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder)** · [View the offline demo](https://github.com/kdavis46/zayis-lead-finder/blob/main/demo.cjs)  
+Follow a Fulton County insurance agency search from territory selection to a ranked prospect list. Inspect the n8n workflow, scoring rules and Google Sheets template.
+
 **[Credit union risk dashboard](https://github.com/kdavis46/mock-credit-union-bi-dashboard)** · [Open the five-page PDF](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/dashboard/mock_credit_union_dashboard.pdf)  
 Explore loan exposure and deposit concentration in synthetic data. Follow the SQL checks behind a discrepancy in the reported loan count.
 
