@@ -12,8 +12,6 @@ Follow a Fulton County insurance agency search from territory selection to a ran
 **[Credit union risk dashboard](https://github.com/kdavis46/mock-credit-union-bi-dashboard)** · [Open the five-page PDF](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/dashboard/mock_credit_union_dashboard.pdf)  
 Explore loan exposure and deposit concentration in synthetic data. Follow the SQL checks behind a discrepancy in the reported loan count.
 
-**[AI-assisted research workflow](https://github.com/kdavis46/ai-research-workflow)** · [See the sample output](https://github.com/kdavis46/ai-research-workflow/blob/main/example.csv)  
-Follow five sample records from research to review. See how the workflow handles duplicates, closed postings and missing information.
 
 ## Automation and customer experience
 
