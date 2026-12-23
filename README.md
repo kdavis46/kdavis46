@@ -14,7 +14,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 ### [Payment fraud detection and alert review](https://github.com/kdavis46/financial-fraud-detection-analytics)
 
-**Which alerts should an analyst review first?** Across 12,515 simulated payments, rapid purchases flagged more fraud cases while amount spikes identified more dollars at risk. The PostgreSQL analysis measures false alarms and missed cases, with an independent Python check.
+**Which alerts should an analyst review first?** Across 12,515 payments, rapid purchases flagged more fraud cases while amount spikes identified more dollars at risk. The PostgreSQL analysis measures false alarms and missed cases, with an independent Python check.
 
 [View the dashboard](https://github.com/kdavis46/financial-fraud-detection-analytics/blob/main/reports/dashboard.svg) · [Follow a six-payment investigation](https://github.com/kdavis46/financial-fraud-detection-analytics#a-false-alarm-worth-investigating)
 
