@@ -39,4 +39,4 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 - [School attendance](https://github.com/kdavis46/ImaginED-attendance-analytics) compares 897 synthetic attendance records across nine schools.
 - [Workforce readiness](https://github.com/kdavis46/kitt-labs-workforce-readiness-dashboard) tracks certification milestones, partnerships and program reach.
 
-**Credentials** · MBA, Albany State University · Google Data Analytics · HackerRank SQL (Advanced) · CompTIA Security+
+**Credentials** · MBA, Albany State University · Google Data Analytics · HackerRank SQL (Advanced) · [CompTIA Security+](https://www.credly.com/badges/1c4f1a03-b5a0-4bc4-8b2b-262025c69d64/public_url)
