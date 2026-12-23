@@ -20,7 +20,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 ### [Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder)
 
-**Which prospects deserve a closer look?** This n8n workflow plans searches across 34 communities and 21 industries. JavaScript filters duplicates, checks geography and ranks prospects for human review. The offline test turns five fictional listings into two candidates.
+**Which prospects deserve a closer look?** This n8n workflow plans searches across 34 communities and 21 industries. JavaScript filters duplicates, checks geography and ranks prospects for human review. The offline test turns five listings into two candidates.
 
 [Explore the worked example](https://github.com/kdavis46/zayis-lead-finder#readme) · [Inspect the demo](https://github.com/kdavis46/zayis-lead-finder/blob/main/demo.cjs)
 
