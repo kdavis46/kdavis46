@@ -12,6 +12,12 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 [See the findings](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/documentation/findings_and_recommendations.md) · [Review the PostgreSQL](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/sql/risk_review.sql)
 
+### [Payment fraud detection and alert review](https://github.com/kdavis46/financial-fraud-detection-analytics)
+
+**Which alerts should an analyst review first?** Across 12,515 simulated payments, rapid purchases flagged more fraud cases while amount spikes identified more dollars at risk. The PostgreSQL analysis measures false alarms and missed cases, with an independent Python check.
+
+[View the dashboard](https://github.com/kdavis46/financial-fraud-detection-analytics/blob/main/reports/dashboard.svg) · [Follow a six-payment investigation](https://github.com/kdavis46/financial-fraud-detection-analytics#a-false-alarm-worth-investigating)
+
 ### [Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder)
 
 **Which prospects deserve a closer look?** This n8n workflow plans searches across 34 communities and 21 industries. JavaScript filters duplicates, checks geography and ranks prospects for human review. The offline test turns five fictional listings into two candidates.
