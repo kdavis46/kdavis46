@@ -37,7 +37,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 | [KarithruAI](https://github.com/kdavis46/karithru-agentic-system) | Python rules and 11 tests for order approval, inventory and risk review |
 | [Ellie receptionist](https://github.com/kdavis46/ellie-receptionist) | Six sample FAQs demonstrate how local rules answer or escalate a request |
 | [Employee recognition](https://github.com/kdavis46/spec-driven-feature-design-template) | Requirements, proposed API and acceptance scenarios for a moderation workflow |
-| [Waitlist automation](https://github.com/kdavis46/n8n-waitlist-automation) | n8n simulation of registration, duplicate checks and confirmation drafts |
+| [Waitlist automation](https://github.com/kdavis46/n8n-waitlist-automation) | n8n workflow for registration, duplicate checks and confirmation drafts |
 | [Savings calculator](https://github.com/kdavis46/zayis-business-tools) | An offline calculator that separates time saved from cash savings |
 
 ## Program reporting
