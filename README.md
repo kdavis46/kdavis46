@@ -8,7 +8,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 ### [Credit union portfolio review](https://github.com/kdavis46/mock-credit-union-bi-dashboard)
 
-**Can a risk flag guide collections?** I compared a Power BI rule with the source status for 1,000 synthetic records. Of 232 flagged records, only 58 carried a delinquent status. The analysis shows why the denominator and the definition of risk both matter.
+**Can a risk flag guide collections?** I compared a Power BI rule with the source status for 1,000 records. Of 232 flagged records, only 58 carried a delinquent status. The analysis shows why the denominator and the definition of risk both matter.
 
 [See the findings](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/documentation/findings_and_recommendations.md) · [Review the PostgreSQL](https://github.com/kdavis46/mock-credit-union-bi-dashboard/blob/main/sql/risk_review.sql)
 
@@ -42,7 +42,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 ## Program reporting
 
-- [School attendance](https://github.com/kdavis46/ImaginED-attendance-analytics) compares 897 synthetic attendance records across nine schools.
+- [School attendance](https://github.com/kdavis46/ImaginED-attendance-analytics) compares 897 attendance records across nine schools.
 - [Workforce readiness](https://github.com/kdavis46/kitt-labs-workforce-readiness-dashboard) tracks certification milestones, partnerships and program reach.
 
 **Credentials** · MBA, Albany State University · Google Data Analytics · HackerRank SQL (Advanced) · [CompTIA Security+](https://www.credly.com/badges/1c4f1a03-b5a0-4bc4-8b2b-262025c69d64/public_url)
