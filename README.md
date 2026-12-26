@@ -18,6 +18,12 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 [View the dashboard](https://github.com/kdavis46/financial-fraud-detection-analytics/blob/main/reports/dashboard.svg) · [Follow a six-payment investigation](https://github.com/kdavis46/financial-fraud-detection-analytics#a-false-alarm-worth-investigating)
 
+### [Log4j vulnerability review and ransomware recovery](https://github.com/kdavis46/kdavis46/tree/main/cybersecurity/log4j-and-recovery)
+
+**Who needs to act on a critical security advisory?** I reviewed CISA guidance on CVE-2021-44228, checked an infrastructure inventory for potentially affected systems and identified the teams responsible for remediation. In a separate lab, I used Python to work through an encrypted archive recovery exercise.
+
+[Read the case study](https://github.com/kdavis46/kdavis46/tree/main/cybersecurity/log4j-and-recovery) · [Review the advisory summary](https://github.com/kdavis46/kdavis46/tree/main/cybersecurity/log4j-and-recovery#advisory-summary)
+
 ### [Zayis Lead Finder](https://github.com/kdavis46/zayis-lead-finder)
 
 **Which prospects deserve a closer look?** This n8n workflow plans searches across 34 communities and 21 industries. JavaScript filters duplicates, checks geography and ranks prospects for human review. The offline test turns five listings into two candidates.
