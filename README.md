@@ -4,6 +4,8 @@
 
 I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales and staffing three times a day taught me to ask which decision a report will change. Today I use SQL, Power BI and automation to answer that question across finance, customer service and operations.
 
+[Zayis LLC · Zayis.org](https://zayis.org/)
+
 ## Start here
 
 ### [Credit union portfolio review](https://github.com/kdavis46/mock-credit-union-bi-dashboard)
