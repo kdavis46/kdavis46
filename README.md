@@ -4,8 +4,6 @@
 
 I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales and staffing three times a day taught me to ask which decision a report will change. Today I use SQL, Power BI and automation to answer that question across finance, customer service and operations.
 
-[Zayis LLC · Zayis.org](https://zayis.org/)
-
 ## Start here
 
 ### [Credit union portfolio review](https://github.com/kdavis46/mock-credit-union-bi-dashboard)
@@ -36,7 +34,7 @@ I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales an
 
 **Which prospects deserve a closer look?** This n8n workflow plans searches across 34 communities and 21 industries. JavaScript filters duplicates, checks geography and ranks prospects for human review. The offline test turns five listings into two candidates.
 
-[Explore the worked example](https://github.com/kdavis46/zayis-lead-finder#readme) · [Inspect the demo](https://github.com/kdavis46/zayis-lead-finder/blob/main/demo.cjs)
+[Explore the worked example](https://github.com/kdavis46/zayis-lead-finder#readme) · [Inspect the demo](https://github.com/kdavis46/zayis-lead-finder/blob/main/demo.cjs) · [Zayis.org](https://zayis.org/)
 
 ### [Walmart sales analysis](https://github.com/kdavis46/Walmart-Sales-Analysis)
 
