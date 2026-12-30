@@ -1,8 +1,12 @@
 # Karl Davis, MBA
 
-**Business intelligence · SQL · Power BI · Workflow automation**
+**Applied AI · Business Intelligence · Workflow Automation · Cybersecurity**
 
-I managed three 24-hour restaurants and a team of 65+ people. Reviewing sales and staffing three times a day taught me to ask which decision a report will change. Today I use SQL, Power BI and automation to answer that question across finance, customer service and operations.
+I’m a business intelligence consultant and AI evaluator with an MBA and CompTIA Security+ certification. I integrate AI into business workflows and check model responses for factual errors and gaps in reasoning.
+
+I build dashboards with SQL and Power BI to help finance and operations teams track revenue, costs and risk. I also built Zayis Lead Finder, an n8n workflow that ranks sales prospects across 34 communities.
+
+As a district manager, I owned the P&L for three 24-hour restaurants with about $3M in annual sales. In one fiscal period, my team grew sales by **19.1%** and value profit by **226.5%** year over year.
 
 ## Start Here
 
